@@ -1,0 +1,4 @@
+__pycache__/
+.makefun/*
+!.makefun/freshness.json
+!.makefun/owner.json
